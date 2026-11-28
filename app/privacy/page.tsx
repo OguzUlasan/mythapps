@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: "How Myth Apps apps handle your data.",
 };
 
-const UPDATED = "22 November 2026";
+const UPDATED = "28 November 2026";
 
 export default function Privacy() {
   return (
@@ -18,7 +18,9 @@ export default function Privacy() {
         <p>
           This policy covers every app published by <strong>Myth Apps</strong> (“we”, “us”) on the Apple App Store and
           on the web. Some apps need more detail; each app’s own page lists exactly what it stores. For example,
-          see <Link href="/rareparty#privacy">Rare Party</Link>. Questions or requests:{" "}
+          see <Link href="/rareparty#privacy">Rare Party</Link>,{" "}
+          <Link href="/phonedetective#privacy">Phone Detective</Link> or <Link href="/zarola#privacy">Zarola</Link>.
+          Questions or requests:{" "}
           <a href="mailto:hello@mythapps.com">hello@mythapps.com</a>.
         </p>
 
@@ -41,6 +43,14 @@ export default function Privacy() {
           Some apps store text you enter so the app can work: for example, a nickname and the answers you play
           in a game. Each app’s page explains who can see this and when it is deleted.
         </p>
+        <h3 id="ai">Questions you ask an AI feature</h3>
+        <p>
+          Some apps answer questions with AI: for example, the rules referee in{" "}
+          <Link href="/zarola#privacy">Zarola</Link>. Your question, and a photo if the app lets you add one, is sent
+          to Google Gemini on Google Cloud Vertex AI only to produce the answer. We do not store these questions or
+          photos, and a photo is discarded once the answer is made. Under Google Cloud’s terms, Google does not use
+          this data to train its models.
+        </p>
         <h3>Usage and diagnostics</h3>
         <p>
           We record anonymous events, such as “a game was finished” or “the paywall was shown”, to understand
@@ -58,7 +68,12 @@ export default function Privacy() {
           <li>
             <strong>Google Firebase</strong> (Analytics, Crashlytics, Firestore, Cloud Functions, Hosting,
             Authentication): runs the app’s servers and stores the data above. Our app data is stored in the EU
-            (europe-west1 / eur3) where the app allows it.
+            (europe-west1 / eur3) where the app allows it. Firebase App Check, using Apple App Attest, checks
+            that requests to our servers come from our real app.
+          </li>
+          <li>
+            <strong>Google Cloud Vertex AI</strong> (Gemini): answers questions in apps with an AI feature, as
+            described above. It may process a request outside the EU.
           </li>
           <li><strong>RevenueCat</strong>: subscription status.</li>
           <li><strong>Apple</strong>: App Store payments and app distribution.</li>
@@ -67,7 +82,10 @@ export default function Privacy() {
 
         <h2>Why we use it (legal bases)</h2>
         <ul>
-          <li>To provide the app you asked for, under our contract with you: game rooms, saved settings, purchases.</li>
+          <li>
+            To provide the app you asked for, under our contract with you: game rooms, saved settings, answers to
+            the questions you ask, purchases.
+          </li>
           <li>Our legitimate interest in keeping the app working and improving it: crash reports, anonymous usage events.</li>
           <li>Your consent, where the law requires it. You can withdraw consent at any time.</li>
         </ul>

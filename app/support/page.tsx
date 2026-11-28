@@ -24,6 +24,9 @@ export default function Support() {
           <li>
             <Link href="/phonedetective#support">Phone Detective</Link>
           </li>
+          <li>
+            <Link href="/zarola#support">Zarola: Board Game Rules</Link>
+          </li>
         </ul>
         <h2>Subscriptions</h2>
         <ul>

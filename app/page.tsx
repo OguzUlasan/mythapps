@@ -34,7 +34,7 @@ export default function Home() {
           </h1>
           
           <p className="text-lg md:text-xl text-zinc-400 font-light max-w-2xl mx-auto leading-relaxed">
-            Myth Apps is a boutique digital studio specializing in high-performance mobile and web applications. We don't just build apps; we craft experiences that users love.
+            Myth Apps is a boutique digital studio specializing in high-performance mobile and web applications. We don&apos;t just build apps; we craft experiences that users love.
           </p>
 
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -89,7 +89,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-purple-900/10 pointer-events-none" />
         <div className="max-w-3xl mx-auto text-center relative z-10">
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-6">Ready to start your next project?</h2>
-          <p className="text-xl text-zinc-400 mb-10">Drop us a line and let's discuss how we can bring your vision to life.</p>
+          <p className="text-xl text-zinc-400 mb-10">Drop us a line and let&apos;s discuss how we can bring your vision to life.</p>
           <a href="mailto:hello@mythapps.com" className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 text-white font-bold text-lg hover:scale-105 transition-transform shadow-lg shadow-purple-500/25">
             Contact Us Today
           </a>
@@ -104,7 +104,7 @@ export default function Home() {
             Myth Apps
           </div>
           <p>© 2026 Myth Apps. All rights reserved.</p>
-          <p className="mt-2 space-x-4"><a href="/rareparty" className="hover:text-white">Rare Answer</a><a href="/phonedetective" className="hover:text-white">Phone Detective</a><a href="/support" className="hover:text-white">Support</a><a href="/privacy" className="hover:text-white">Privacy</a><a href="/terms" className="hover:text-white">Terms</a></p>
+          <p className="mt-2 space-x-4"><a href="/rareparty" className="hover:text-white">Rare Answer</a><a href="/phonedetective" className="hover:text-white">Phone Detective</a><a href="/zarola" className="hover:text-white">Zarola</a><a href="/support" className="hover:text-white">Support</a><a href="/privacy" className="hover:text-white">Privacy</a><a href="/terms" className="hover:text-white">Terms</a></p>
         </div>
       </footer>
     </div>
