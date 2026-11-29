@@ -9,7 +9,7 @@ const LIVE = false;
 export const metadata: Metadata = {
   title: "Zarola: Board Game Rules · Myth Apps",
   description:
-    "An AI referee for board games that cites the rulebook, plus score keeping, friend leagues and “what should we play?”.",
+    "An AI referee for board games that cites the rulebook, plus score keeping and “what should we play?”.",
 };
 
 export default function Zarola() {
@@ -20,7 +20,7 @@ export default function Zarola() {
         <h1 className="mt-2 text-4xl md:text-5xl font-black tracking-tight">Zarola: Board Game Rules</h1>
         <p className="mt-4 text-lg text-zinc-300 max-w-xl">
           Settle the rules argument before it starts. Ask the AI referee and it answers from the rules, citing the
-          section it used. Keep score, run a league with your friends and get an answer to “what should we play
+          section it used. Keep score, see who wins most at your table and get an answer to “what should we play
           tonight?”.
         </p>
         {LIVE ? (
@@ -63,6 +63,16 @@ export default function Zarola() {
           Use “Restore purchases” in the app with the same Apple ID. To manage or cancel, go to iPhone Settings →
           your name → Subscriptions.
         </p>
+        <h3>Do I need an account?</h3>
+        <p>
+          No. Zarola works without one. If you want your games and Pro on another iPhone, you can sign in with Apple
+          from Profile › Account; the games you played as a guest move into that account.
+        </p>
+        <h3>How do I delete my account?</h3>
+        <p>
+          In the app: Profile › Account › Delete account. It deletes your data straight away (details below). It does
+          not cancel a subscription; do that in iPhone Settings → your name → Subscriptions.
+        </p>
         <h3>Something else?</h3>
         <p>
           Email <a href="mailto:hello@mythapps.com?subject=Zarola">hello@mythapps.com</a>. Please include your iPhone
@@ -76,19 +86,30 @@ export default function Zarola() {
         </p>
         <ul>
           <li>
-            <strong>No account.</strong> The app uses a random anonymous ID (Firebase Anonymous Authentication). We
-            never ask for your name, email or phone number.
+            <strong>Account is optional.</strong> Without one, the app uses a random anonymous ID (Firebase Anonymous
+            Authentication). If you choose Sign in with Apple, we receive an identifier from Apple and, if you allow
+            it, your name and email address (which may be an Apple private relay address). They are stored by
+            Firebase Authentication and used only to keep your data across devices. We never email you, never show
+            your email to anyone and never ask for your phone number.
           </li>
           <li>
-            <strong>Your game data</strong> (Firestore, stored in the EU): the games you play, your scores and the
-            players you add, saved under your anonymous ID. Only your app can read it. Our servers also keep records
-            of whether you have Pro or a Night Pack and how many free questions you have used today; the app cannot
-            change these.
+            <strong>Your game data</strong> (Firestore, stored in the EU): the games you play, your scores, the
+            players you add, your display name and the table house rules you save, under your account ID. Our servers
+            also keep records of whether you have Pro or a Night Pack and how many free questions you have used; the
+            app cannot change these.
+          </li>
+          <li>
+            <strong>What other people see.</strong> Only if you use friends or leagues: the display name you choose is
+            shown to friends you connect with a code you share and to members of leagues you join, together with the
+            league results you play in. Nobody can search for you, and we never read your contacts.
           </li>
           <li>
             <strong>AI referee</strong> (Google Gemini on Google Cloud Vertex AI): your question, and a photo if you
-            add one, is sent to Google to produce the answer, together with our rule summary for that game. We don’t
-            store your questions or photos; a photo is used only to answer and is then discarded. Google may process
+            add one, is sent to Google to produce the answer, together with our rule summary for that game and, for
+            the house-rules referee, the house rules you saved for that game. We don’t store your questions or photos
+            with your account; a photo is used only to answer and is then discarded. To answer repeat questions
+            faster, the answer to a general rules question (no photo, no saved house rules) is kept for up to 30 days
+            under a fingerprint of the question, without your ID or the question text. Google may process
             the request in any region where the model runs, and under Google Cloud’s terms it does not use this data
             to train its models.
           </li>
@@ -106,16 +127,20 @@ export default function Zarola() {
             servers come from the real Zarola app. It does not identify you.
           </li>
           <li>
-            <strong>Purchases</strong> (Apple, RevenueCat): your anonymous ID and your Apple purchase receipt, to check
+            <strong>Purchases</strong> (Apple, RevenueCat): your account ID and your Apple purchase receipt, to check
             whether you have Pro or a Night Pack. Apple handles payment; we never see your card.
           </li>
           <li>No ads, no tracking across other apps or websites, and no data selling.</li>
         </ul>
         <p>
-          <strong>Delete my data:</strong> email{" "}
-          <a href="mailto:hello@mythapps.com?subject=Zarola%20data">hello@mythapps.com</a> and we will delete your
-          games, scores, players and the records kept under your anonymous ID. Deleting the app does not delete data
-          stored on our servers. A Pro subscription stays on your Apple ID and can be restored.
+          <strong>Delete your account:</strong> in the app, Profile › Account › Delete account. It deletes your games,
+          guest players, friends, house rules, profile and the records kept under your account ID, removes you from
+          leagues (results stay for the other members, with your name replaced by “Former member”), revokes Sign in
+          with Apple and deletes the account. A subscription is managed by Apple and is not cancelled by deleting the
+          account. Our purchase provider, RevenueCat, keeps a purchase record under your account ID; email{" "}
+          <a href="mailto:hello@mythapps.com?subject=Zarola%20data">hello@mythapps.com</a> and we will delete it too.
+          You can also email us to delete your data if you can’t use the app. Deleting the app alone does not delete
+          data stored on our servers.
         </p>
       </Prose>
     </Shell>

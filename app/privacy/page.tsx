@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: "How Myth Apps apps handle your data.",
 };
 
-const UPDATED = "28 November 2026";
+const UPDATED = "29 November 2026";
 
 export default function Privacy() {
   return (
@@ -37,6 +37,12 @@ export default function Privacy() {
         <p>
           Most of our apps do not ask you to create an account. They use a random, anonymous identifier, created
           by Google Firebase on your device. It is not linked to your name, email or phone number.
+        </p>
+        <p>
+          Some apps, such as <Link href="/zarola#privacy">Zarola</Link>, let you sign in with Apple if you want your
+          data on more than one device. This is optional. If you do, we receive an identifier from Apple and, if you
+          allow it, your name and email address (which may be an Apple private relay address). We use them only to
+          keep your account working; we don’t send you marketing email. You can delete the account in the app.
         </p>
         <h3>Things you type</h3>
         <p>

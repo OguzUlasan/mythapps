@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: "Terms of use for Zarola: Board Game Rules, Zarola Pro and the Night Pack.",
 };
 
-const UPDATED = "28 November 2026";
+const UPDATED = "29 November 2026";
 
 export default function ZarolaTerms() {
   return (
@@ -57,8 +57,8 @@ export default function ZarolaTerms() {
         <h2>Zarola Pro</h2>
         <ul>
           <li>
-            Zarola Pro gives unlimited referee questions within fair use, photo questions and every Pro feature shown in
-            the app.
+            Zarola Pro gives unlimited referee questions within fair use, the house-rules referee and photo
+            questions. The full list of what Pro includes is shown in the app before you buy.
           </li>
           <li>
             Pro is sold as a monthly ($4.99 in the US) or a yearly ($29.99 in the US) auto-renewing subscription. New
@@ -90,6 +90,17 @@ export default function ZarolaTerms() {
           </li>
         </ul>
 
+        <h2>Accounts, friends and leagues</h2>
+        <ul>
+          <li>
+            You can use Zarola without an account. Signing in with Apple is optional and keeps your data across
+            devices. You can delete your account in the app at any time.
+          </li>
+          <li>
+            If you use friends or leagues, the display name you choose is shown to the people you connect with. Don’t
+            use a name that impersonates someone or is offensive; we may remove such names.
+          </li>
+        </ul>
         <h2>Game names and trademarks</h2>
         <p>
           Game names, logos and other trademarks belong to their publishers and owners. Zarola and Myth Apps are not
